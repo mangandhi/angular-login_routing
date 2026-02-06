@@ -1,0 +1,78 @@
+.login-wrapper {
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+.form-side {
+    background-color: #ffffff;
+    height: 100vh;
+}
+
+.image-side {
+    width: 600px; 
+    height: 100vh;
+    flex-shrink: 0;
+    overflow: hidden; 
+}
+
+.login-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+.login-card {
+    width: 360px !important;    
+    min-height: 508px;      
+}
+
+.brand-logo {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 800;
+    font-size: 28px;
+    color: #333;   
+}
+
+.brand-o { color: #4361ee; }
+
+.sign-in-text {
+    font-size: 20px;
+    color: #666;
+}
+
+.custom-input {
+    border-radius: 8px;
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    height: 48px !important;
+    width: 100%;
+}
+
+.custom-input:focus {
+    box-shadow: none !important;
+    border-color: #4361ee !important; 
+    outline: none;
+}
+
+.input-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%); 
+    pointer-events: none;
+}
+
+.custom-btn {
+    background-color: #4540E1; 
+    border: none;
+    border-radius: 30px;
+    font-weight: 600;
+    height: 48px !important;
+    color: white;
+}
+
+.custom-link { color: #4361ee; }
+hr { color: #ccc; opacity: 0.5; }

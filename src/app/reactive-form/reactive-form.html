@@ -1,0 +1,43 @@
+<div class="container mt-5">
+    <div class="card shadow-sm p-4">
+      <h2 class="mb-4 fw-bold">Get in Touch</h2>
+      
+      <form [formGroup]="contactForm" (ngSubmit)="onSubmit()">
+        <div class="row">
+          <div class="col-md-6 mb-3">
+            <input type="text" class="form-control p-3" placeholder="First Name" formControlName="firstName"
+              [class.is-invalid]="contactForm.get('firstName')?.invalid && contactForm.get('firstName')?.touched">
+          </div>
+  
+          <div class="col-md-6 mb-3">
+            <input type="text" class="form-control p-3" placeholder="Last Name" formControlName="lastName"
+              [class.is-invalid]="contactForm.get('lastName')?.invalid && contactForm.get('lastName')?.touched">
+          </div>
+        </div>
+  
+        <div class="row">
+          <div class="col-md-6 mb-3">
+            <input type="text" class="form-control p-3" placeholder="Mobile Number" formControlName="mobileNumber"
+              [class.is-invalid]="contactForm.get('mobileNumber')?.invalid && contactForm.get('mobileNumber')?.touched">
+            <div class="invalid-feedback">Enter a valid 10-digit number.</div>
+          </div>
+  
+          <div class="col-md-6 mb-3">
+            <input type="email" class="form-control p-3" placeholder="Email" formControlName="email"
+              [class.is-invalid]="contactForm.get('email')?.invalid && contactForm.get('email')?.touched">
+            <div class="invalid-feedback">Enter a valid email address.</div>
+          </div>
+        </div>
+  
+        <div class="mb-4">
+          <textarea class="form-control p-3" rows="4" placeholder="Description" formControlName="description"
+            [class.is-invalid]="contactForm.get('description')?.invalid && contactForm.get('description')?.touched"></textarea>
+        </div>
+  
+        <button type="submit" class="btn btn-primary px-5 py-2 rounded-pill fw-bold" 
+                style="background-color: #4540E1; border: none;">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </div>

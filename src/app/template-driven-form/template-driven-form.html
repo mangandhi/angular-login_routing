@@ -1,0 +1,76 @@
+<div class="login-wrapper vh-100 d-flex overflow-hidden">
+    
+    <div class="form-side flex-grow-1 d-flex align-items-center justify-content-center">
+        <div class="card border-0 login-card bg-transparent">
+            <div class="card-body text-center d-flex flex-column justify-content-center px-4">
+                
+                <div class="mb-4">
+                    <h1 class="brand-logo mb-3">H<span class="brand-o">o</span>meCare</h1>
+                    <p class="sign-in-text m-0">Sign in to continue</p>
+                </div>
+
+                <form #loginForm="ngForm" (ngSubmit)="onSubmit(loginForm)">
+                    <div class="mb-3 text-start">
+                        <input type="text" 
+                               class="form-control custom-input" 
+                               placeholder="Name" 
+                               name="name" 
+                               required 
+                               [(ngModel)]="user.name" 
+                               #name="ngModel">
+                        <small class="text-danger ms-1" *ngIf="name.invalid && name.touched">
+                            Name is required
+                        </small> 
+                    </div>
+                    <div class="mb-4 text-start">
+                        <div class="position-relative">
+                            <input type="email" 
+                                   class="form-control custom-input" 
+                                   placeholder="Email" 
+                                   name="email" 
+                                   required 
+                                   email 
+                                   [(ngModel)]="user.email" 
+                                   #email="ngModel">
+                            
+                            <span class="input-icon">
+                                <i class="bi bi-envelope text-muted" style="font-size: 1.2rem;"></i>
+                            </span>
+                        </div>
+                        
+                        <small class="text-danger ms-1" *ngIf="email.invalid && email.touched">
+                            Enter a valid email
+                        </small>
+                    </div>
+
+                    <div class="d-grid mb-4">
+                        <button type="submit" class="btn btn-primary custom-btn">Get OTP</button>
+                    </div>
+                </form>
+
+                <div>
+                    <p class="small text-muted mb-3">
+                        By Clicking on Sign In, I accept the 
+                        <a href="#" class="text-decoration-none fw-bold custom-link">Terms & Condition</a> & 
+                        <a href="#" class="text-decoration-none fw-bold custom-link">Privacy Policy</a>
+                    </p>
+
+                    <div class="d-flex align-items-center mb-3">
+                        <hr class="flex-grow-1">
+                        <span class="mx-3 text-muted fw-bold small">OR</span>
+                        <hr class="flex-grow-1">
+                    </div>
+
+                    <div class="text-center">
+                        <p class="fw-bold text-secondary mb-1">Are You a Service Partner?</p>
+                        <a href="#" class="text-decoration-none fw-bold custom-link">Join Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="image-side d-none d-lg-block">
+        <img src="assets/images/Frame1236.png" alt="HomeCare Services" class="login-img">
+    </div>
+</div>

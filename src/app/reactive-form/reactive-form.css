@@ -1,0 +1,21 @@
+.form-control {
+    border-radius: 10px;
+    border: 1px solid #ced4da;
+    background-color: #fff;
+  }
+  
+  .form-control:focus {
+    box-shadow: none;
+    border-color: #3f51b5;
+  }
+  
+  .card {
+    border-radius: 15px;
+    border: none;
+    max-width: 700px;
+    margin: auto;
+  }
+  
+  h2 {
+    color: #333;
+  }
